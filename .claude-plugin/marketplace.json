@@ -1,0 +1,5 @@
+{
+  "name": "claude-session-ticker",
+  "owner": { "name": "Cryst0fer" },
+  "plugins": [{ "name": "session-ticker", "source": "./" }]
+}

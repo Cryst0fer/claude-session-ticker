@@ -1,0 +1,7 @@
+{
+  "name": "session-ticker",
+  "version": "0.1.0",
+  "description": "A thin line of session stats above the prompt",
+  "license": "Unlicense",
+  "types": "./types/index.d.ts"
+}
